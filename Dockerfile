@@ -2,7 +2,7 @@
 FROM docker:29.10.1-cli AS docker
 
 # The actual base image
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 # hadolint ignore=DL3002,DL3066
 USER root
